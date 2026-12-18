@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Dirección · Numeración de perfiles · XVIII Convocatoria ECG</title>
+<link rel="stylesheet" href="css/estilo.css"><meta name="robots" content="noindex">
+<style>td,th{padding:6px 8px;border-bottom:1px solid #ddd;text-align:left;font-size:14px}table{border-collapse:collapse;width:100%}input.cod{width:110px}</style></head>
+<body><header class="cab"><div class="cab-in"><img id="logo" alt="UCACUE" style="height:56px"><div><div class="cab-1">DIRECCIÓN DE INVESTIGACIÓN Y DESARROLLO · USO INTERNO</div><h1>Numeración de perfiles recibidos</h1><div class="cab-2">Estampa el código consecutivo ECG-01, ECG-02… en la portada del perfil</div></div></div></header>
+<main style="max-width:900px;margin:20px auto;padding:0 16px"><section class="tarjeta">
+<div class="caja info">1) Cargue los perfiles (.docx) en el orden en que llegaron. 2) Revise el número inicial. 3) Descargue: cada perfil sale con su código en la portada, en la ficha 1.1 y en el control de versión, y con el código al inicio del nombre del archivo. Todo ocurre en este computador: no se sube nada.</div>
+<div class="grid" style="margin-top:12px"><div class="campo"><label for="sig">Siguiente número a asignar</label><div class="ayuda">Se recuerda en este navegador. Ajústelo si numera en otro computador.</div><input id="sig" type="number" min="1" step="1" value="1"></div>
+<div class="campo"><label for="arch">Perfiles recibidos (.docx)</label><input id="arch" type="file" accept=".docx" multiple></div></div>
+<div id="lista" style="margin-top:12px"></div><div class="acciones"><button class="btn" id="go" disabled>Numerar y descargar (ZIP)</button></div><div id="res"></div></section></main>
+<script src="lib/jszip.min.js"></script><script src="js/logo.js"></script><script src="js/perfil_docx.js"></script><script src="js/direccion.js"></script></body></html>

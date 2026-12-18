@@ -1,0 +1,79 @@
+:root{--rojo:#a60f2d;--rojo2:#7d0b22;--gris:#f3f4f6;--borde:#d1d5db;--txt:#1f2937;--ok:#166534;--aviso:#92400e;--err:#b91c1c;--azul:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Calibri,Arial,sans-serif;color:var(--txt);background:#fafafa;font-size:15px;line-height:1.45}
+.cab{background:#fff;border-bottom:4px solid var(--rojo)}
+.cab-in{max-width:1180px;margin:0 auto;padding:12px 18px;display:flex;gap:16px;align-items:center}
+.logo{height:56px;width:auto}
+.cab-1{font-size:12px;color:#6b7280;text-transform:uppercase;letter-spacing:.04em}
+h1{font-size:19px;margin:2px 0;color:var(--rojo2)}
+.cab-2{font-size:13px;color:#4b5563}
+.pasos{max-width:1180px;margin:10px auto 0;padding:0 18px;display:flex;flex-wrap:wrap;gap:6px}
+.pasos button{border:1px solid var(--borde);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;color:#374151}
+.pasos button.act{background:var(--rojo);color:#fff;border-color:var(--rojo)}
+.pasos button .n{display:inline-block;min-width:18px;height:18px;border-radius:9px;background:#e5e7eb;color:#374151;font-size:11px;line-height:18px;text-align:center;margin-right:5px}
+.pasos button.act .n{background:#fff;color:var(--rojo)}
+.pasos button.bad .n{background:var(--err);color:#fff}
+.pasos button.good .n{background:#16a34a;color:#fff}
+.layout{max-width:1180px;margin:12px auto 90px;padding:0 18px;display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:18px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.panel{order:-1;position:static!important}}
+main{background:#fff;border:1px solid var(--borde);border-radius:10px;padding:20px 22px}
+main h2{margin:0 0 4px;font-size:21px;color:var(--rojo2)}
+.intro{color:#4b5563;margin:0 0 14px}
+.caja{border-radius:8px;padding:10px 14px;margin:12px 0;font-size:14px}
+.caja.info{background:#eff6ff;border:1px solid #bfdbfe}
+.caja.aviso{background:#fffbeb;border:1px solid #fde68a;color:#78350f}
+.caja.err{background:#fef2f2;border:1px solid #fecaca;color:#7f1d1d}
+.caja.ok{background:#f0fdf4;border:1px solid #bbf7d0;color:#14532d}
+.panel{position:sticky;top:10px;align-self:start;background:#fff;border:1px solid var(--borde);border-radius:10px;padding:14px;font-size:13.5px}
+.panel h3{margin:0 0 8px;font-size:14px;color:var(--rojo2)}
+.panel .fila{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px dashed #e5e7eb}
+.panel .fila:last-child{border-bottom:0}
+.b{font-weight:600}.ok{color:var(--ok)}.mal{color:var(--err)}.av{color:var(--aviso)}
+.barra{height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden;margin:4px 0 8px}
+.barra i{display:block;height:100%;background:#16a34a}
+.barra.mal i{background:var(--err)}
+.tarjeta{border:1px solid var(--borde);border-radius:10px;padding:14px 16px;margin:14px 0;background:#fcfcfd}
+.tarjeta > .tit{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-weight:600;color:var(--rojo2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px 16px}
+.campo label{display:block;font-weight:600;font-size:13.5px;margin-bottom:2px}
+.campo .req{color:var(--err)}
+.campo .ayuda{font-size:12.5px;color:#6b7280;margin-bottom:3px}
+.campo input[type=text],.campo input[type=number],.campo input[type=date],.campo select,.campo textarea{width:100%;padding:8px 10px;border:1px solid var(--borde);border-radius:6px;font:inherit;background:#fff}
+.campo textarea{min-height:76px;resize:vertical}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:2px solid #fca5a5;border-color:var(--rojo)}
+.campo.invalido input,.campo.invalido select,.campo.invalido textarea{border-color:var(--err);background:#fff7f7}
+.campo .error{color:var(--err);font-size:12.5px;min-height:0;margin-top:2px}
+.campo.ancho{grid-column:1/-1}
+.checks{display:flex;flex-wrap:wrap;gap:6px 18px}
+.checks label{font-weight:400;display:flex;align-items:center;gap:6px;font-size:14px}
+.opciones{display:grid;gap:10px}
+.opcion{border:2px solid var(--borde);border-radius:10px;padding:10px 14px;cursor:pointer;display:block}
+.opcion input{margin-right:8px}
+.opcion.sel{border-color:var(--rojo);background:#fff5f6}
+.opcion small{display:block;color:#6b7280;margin-top:3px}
+.btn{background:var(--rojo);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-size:14px;cursor:pointer;font-weight:600}
+.btn:hover{background:var(--rojo2)}
+.btn.sec{background:#fff;color:var(--rojo);border:1px solid var(--rojo)}
+.btn.peq{padding:5px 10px;font-size:12.5px}
+.btn.gris{background:#6b7280}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.quitar{background:none;border:0;color:var(--err);cursor:pointer;font-size:13px}
+.pie{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--borde);padding:10px 0;z-index:5}
+.pie-in{max-width:1180px;margin:0 auto;padding:0 18px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.guardado{font-size:12.5px;color:#6b7280}
+table.t{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
+table.t th,table.t td{border:1px solid var(--borde);padding:5px 8px;text-align:left}
+table.t th{background:var(--gris)}
+.ir{background:none;border:0;color:var(--azul);cursor:pointer;text-decoration:underline;font-size:13px;padding:0 0 0 6px}
+ul.lista{margin:6px 0;padding-left:20px}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.sub{margin:18px 0 6px;font-size:16px;color:var(--rojo2);border-bottom:1px solid var(--borde);padding-bottom:3px}
+.chip{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:999px;padding:1px 9px;font-size:12px;margin-left:6px}
+.cont{font-size:12px;color:#6b6b6b;margin-top:4px}.cont.mal{color:#b00020;font-weight:700}
+ol.mini{margin:6px 0 6px 18px;padding:0}
+
+.paso-final{background:#fff7ed;border:2px solid var(--rojo);border-radius:10px;padding:16px 20px;margin:14px 0}
+.paso-final h3{margin:0 0 8px;color:var(--rojo);font-size:17px}
+.paso-final ol{margin:8px 0 14px 20px;padding:0;font-size:14.5px;line-height:1.6}
+.btn.grande{display:inline-block;text-decoration:none;font-size:17px;padding:14px 28px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.btn.grande:hover{color:#fff}
